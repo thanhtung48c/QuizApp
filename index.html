@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ứng dụng Quiz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h1>Quiz Trắc Nghiệm</h1>
+
+    <div id="quiz-body">
+      <h2 id="question-text">Đang tải câu hỏi...</h2>
+      <div id="options-container">
+        </div>
+      <button id="next-btn">Câu tiếp theo</button>
+    </div>
+
+    <div id="result-container" class="hide">
+      <h2>Hoàn thành!</h2>
+      <p>Bạn đã trả lời đúng <span id="score-text">0</span> trên <span id="total-questions-text">0</span> câu.</p>
+      <button id="restart-btn">Làm lại Quiz</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

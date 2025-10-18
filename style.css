@@ -1,0 +1,104 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.quiz-container {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+  padding: 20px 30px;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-top: 0;
+}
+
+h2 {
+  color: #444;
+  margin-bottom: 20px;
+  min-height: 50px; /* Đảm bảo chiều cao tối thiểu cho câu hỏi */
+}
+
+#options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.option-btn {
+  background-color: #f8f9fa;
+  border: 2px solid #ced4da;
+  border-radius: 5px;
+  padding: 12px 15px;
+  font-size: 16px;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.3s, border-color 0.3s;
+  width: 100%;
+  box-sizing: border-box; /* Đảm bảo padding không làm vỡ layout */
+  line-height: 1.4;
+}
+
+.option-btn:hover:not(:disabled) {
+  background-color: #e9ecef;
+}
+
+.option-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Thêm class này bằng JS khi người dùng chọn */
+.option-btn.selected {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+/* Thêm class này bằng JS để hiển thị đúng/sai */
+.option-btn.correct {
+  background-color: #28a745;
+  color: white;
+  border-color: #28a745;
+}
+
+.option-btn.wrong {
+  background-color: #dc3545;
+  color: white;
+  border-color: #dc3545;
+}
+
+#next-btn, #restart-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  transition: background-color 0.3s;
+}
+
+#next-btn:hover, #restart-btn:hover {
+  background-color: #0056b3;
+}
+
+#next-btn.hide, #result-container.hide {
+  display: none;
+}
